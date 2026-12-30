@@ -1,0 +1,7 @@
+name = "an-app-regex-prism"
+main = "src/index.js"
+compatibility_date = "2025-12-01"
+
+[[routes]]
+pattern = "app-regex-prism.sorcora.com"
+custom_domain = true
